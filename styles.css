@@ -1,0 +1,30 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+#zombie-dome {
+    position: relative;
+    width: 600px;
+    height: 600px;
+    border: 2px solid black;
+}
+
+.circle {
+    position: absolute;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+.human {
+    background-color: red;
+}
+
+.zombie {
+    background-color: green;
+}
+
+.medic {
+    background-color: blue;
+}
